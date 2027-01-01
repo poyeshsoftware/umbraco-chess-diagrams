@@ -1,0 +1,22 @@
+{
+  "id": "Poyesh.Umbraco.ChessDiagrams",
+  "name": "Chess Diagrams",
+  "version": "1.0.0",
+  "allowTelemetry": false,
+  "extensions": [
+    {
+      "type": "propertyEditorUi",
+      "alias": "Poyesh.PropertyEditorUi.ChessDiagram",
+      "name": "Chess position with preview",
+      "element": "/App_Plugins/ChessDiagrams/editor.js",
+      "meta": {
+        "label": "Chess position",
+        "icon": "icon-grid",
+        "group": "Board games",
+        "keywords": ["chess", "fen", "diagram"],
+        "propertyEditorSchemaAlias": "Umbraco.Plain.String",
+        "supportsReadOnly": true
+      }
+    }
+  ]
+}

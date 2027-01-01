@@ -1,0 +1,55 @@
+.chess-diagram {
+  max-width: 28rem;
+  margin: 1.75rem auto;
+  break-inside: avoid;
+  container-type: inline-size;
+}
+.chess-diagram figcaption {
+  font-weight: 700;
+}
+.chess-diagram table {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+.chess-diagram caption {
+  caption-side: bottom;
+  padding: 0.45rem;
+}
+.chess-diagram th {
+  font: 600 0.85rem system-ui;
+  text-align: center;
+}
+.chess-diagram td[data-square] {
+  color: #101c20;
+  font: clamp(16px, 8cqw, 38px) / 1.2 serif;
+  padding: 0;
+  height: 11.11cqw;
+  box-sizing: border-box;
+  border: 1px solid #809390;
+  text-align: center;
+}
+.chess-diagram .light {
+  background: #fffaf0;
+}
+.chess-diagram .dark {
+  background: #acc8be;
+}
+@media print {
+  .chess-diagram {
+    max-width: 90mm;
+    color: #000;
+  }
+  .chess-diagram td[data-square] {
+    background: white;
+    color: black;
+    border: 1px solid #444;
+    font-size: 19pt;
+    height: 9mm;
+  }
+  .chess-diagram td.dark {
+    background: #dedede;
+    print-color-adjust: exact;
+  }
+}

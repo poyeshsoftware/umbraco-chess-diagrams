@@ -1,0 +1,11 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+*.user
+*.nupkg
+*.snupkg
+.DS_Store
+.local/
+out/
+TestResults/

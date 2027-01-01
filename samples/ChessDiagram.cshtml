@@ -1,0 +1,4 @@
+@inherits Umbraco.Cms.Web.Common.Views.UmbracoViewPage<Umbraco.Cms.Core.Models.PublishedContent.IPublishedElement>
+@using Umbraco.Extensions
+@inject Poyesh.ChessDiagrams.ChessDiagrams Diagrams
+@Diagrams.FromContent(Model, "chessFen", Model.Value<string>("chessCaption"), Model.Value<bool>("blackAtBottom"))
