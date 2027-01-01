@@ -1,0 +1,22 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "Chess Diagrams for Umbraco 17",
+  "Category": "Editor Tools",
+  "PackageType": "Package",
+  "LicenseTypes": ["Free"],
+  "Description": "Paste a chess position into an Umbraco 17.9 property editor. Check the squares from either side and give readers a piece list they can use without the board. The Razor example renders a coordinate table, the side to move and an optional question. The editor checks notation and basic structure. It does not decide whether a move is legal.",
+  "DocumentationUrl": "https://github.com/poyeshsoftware/umbraco-chess-diagrams/blob/main/README.md",
+  "IssueTrackerUrl": "https://github.com/poyeshsoftware/umbraco-chess-diagrams/issues",
+  "AuthorDetails": {
+    "Name": "Poyesh Software",
+    "Url": "https://github.com/poyeshsoftware",
+    "Description": "We build open tools for teaching board games. This editor lets a teacher check a printed chess exercise against its written description."
+  },
+  "Tags": ["chess", "FEN", "property editor", "accessibility", "Razor"],
+  "Screenshots": [
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/poyeshsoftware/umbraco-chess-diagrams/main/docs/black-to-move.png",
+      "Caption": "The editor preview above the Razor example in a test page. Both put Black at the bottom. Can the king on h8 move when White has a king on f6 and a queen on g6?"
+    }
+  ]
+}
